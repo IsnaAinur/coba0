@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'user/login.dart';
-import 'user/register.dart';
+import 'user/pemesanan.dart';
 
 void main() {
   runApp(const SumTimeApp());
@@ -21,8 +20,7 @@ class SumTimeApp extends StatelessWidget {
       ),
       initialRoute: '/',
       routes: {
-        '/login': (context) => const LoginPage(),
-        '/register': (context) => const RegisterPage(),
+        '/': (context) => const PemesananPage(),
 
       },
     );
